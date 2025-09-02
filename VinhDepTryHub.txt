@@ -1,0 +1,245 @@
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V2/refs/heads/main/UiREDzV2.lua")))()
+
+       local Window = MakeWindow({
+         Hub = {
+         Title = "VinhDepTryHub",
+         Animation = "Bo Vinh dayy"
+         },
+        Key = {
+        KeySystem = true,
+        Title = "Key Link4m",
+        Description = "Get Key Để Dùng",
+        KeyLink = "https://link4m.com/gBrEUc8",
+        Keys = {"VinhDeptryHub-912012"},
+        Notifi = {
+        Notifications = true,
+        CorrectKey = "Running the Script...",
+       Incorrectkey = "The key is incorrect",
+       CopyKeyLink = "Copied to Clipboard"
+      }
+    }
+  })
+
+       MinimizeButton({
+       Image = "http://www.roblox.com/asset/?id=77529491149726",
+       Size = {60, 60},
+       Color = Color3.fromRGB(10, 10, 10),
+       Corner = true,
+       Stroke = false,
+       StrokeColor = Color3.fromRGB(255, 0, 0)
+      })
+      
+------ Tab
+     local Tab1o = MakeTab({Name = "Blox Fruit"})
+     
+          local Tab2o = MakeTab({Name = "Blox Fruit Có Key"})
+     
+          local Tab3o = MakeTab({Name = "Grow A Garden"})
+          
+          local Tab4o = MakeTab({Name = "99Night The Forest"})
+     
+          local Tab5o = MakeTab({Name = "Steal A Brainrot"})
+     
+          local Tab6o = MakeTab({Name = "Fix Lag"})
+     
+------- BUTTON
+    
+    AddButton(Tab1o, {
+     Name = "Auto Bounty",
+    Callback = function()
+	  repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Team = "Pirates"
+getgenv().Config = {
+    ["Safe Health"] = {30},
+    ["Custom Y Run"] = {
+        Enabled = true,
+        ["Y Run"] = 5000
+    },
+    ["Hunt Method"] = {
+        ["Use Move Predict"] = true,
+        ["Hit and Run"] = false,
+        ["Aimbot"] = true,
+        ["ESP Player"] = true,
+        ["Max Attack Time"] = 70
+    },
+    ["Stats"] = {
+        ["Enable"] = false,
+        ["Reset Stats"] = false,
+        ["Point"] = {
+            ["Points per lift"] = nil,
+            ["Melee"] = nil,
+            ["Defence"] = nil,
+            ["Sword"] = nil,
+            ["Gun"] = nil,
+            ["Devil Fruit"] = nil
+        }
+    },
+    ["Shop"] = {
+        ["Random Fruit"] = false,
+        ["Store Fruit"] = false,
+        ["Zoro Sword"] = false
+    },
+    ["Theme"] = {
+    Name = "Hutao",
+    UIUrl = "",
+    Custom = {
+        ["Enable"] = false,
+        ["title_color"] = Color3.fromRGB(255, 221, 252),
+        ["titleback_color"] = Color3.fromRGB(169, 20, 255),
+        ["list_color"] = Color3.fromRGB(255, 221, 252),
+        ["liststroke_color"] = Color3.fromRGB(151, 123, 207),
+        ["button_color"] = Color3.fromRGB(255, 221, 252),
+        ["title_font"] = Enum.Font.FredokaOne,
+        ["text_font"] = Enum.Font.Gotham,
+        ["title_size"] = 40,
+        ["text_size"] = 24
+        }
+    },
+    ["Setting"] = {
+        ["World"] = nil,
+        ["White Screen"] = false,
+        ["Fast Delay"] = 0.2,
+        ["Tween Speed"] = 350,
+        ["FPS BOOSTER"] = false,
+        ["Url"] = "",
+        ["Chat"] = {
+            Enabled =true,
+            Wait = 350,
+            Massage = {"Nexon on top"}
+        }
+    },
+    ["Skip"] = {
+        ["Avoid V4"] = false,
+        ["Fruit"] = {
+            ["Enabled"] = false,
+            ["Avoid Fruit"] = {
+                "Portal-Portal",
+                "Kitsune-Kitsune"
+            }
+        }
+    },
+    ["Spam All Skill On V4"] = {
+        Enabled = true,
+        ["Weapons"] = {"Melee", "Sword", "Gun", "Blox Fruit"}
+    },
+    ["Items"] = {
+        ["Use"] = {"Melee", "Sword", "Gun", "Blox Fruit"},
+        ["Melee"] = {
+            Enable = true,
+            Delay = 0.2,
+            Skills = {
+                Z = {Enable = true, HoldTime = 0.2},
+                X = {Enable = true, HoldTime = 0.1},
+                C = {Enable = true, HoldTime = 0.1}
+            }
+        },
+        ["Sword"] = {
+            Enable = true,
+            Delay = 0.2,
+            Skills = {
+                Z = {Enable = true, HoldTime = 0.1},
+                X = {Enable = true, HoldTime = 0.1}
+            }
+        },
+        ["Gun"] = {
+            Enable = true,
+            Delay = 0.2,
+            Skills = {
+                Z = {Enable = true, HoldTime = 0.1},
+                X = {Enable = true, HoldTime = 0.1}
+            }
+        },
+        ["Blox Fruit"] = {
+            Enable = true,
+            Delay = 0.1,
+            Skills = {
+                Z = {Enable = true, HoldTime = 0.1},
+                X = {Enable = true, HoldTime = 0.1},
+                C = {Enable = true, HoldTime = 0.15},
+                V = {Enable = true, HoldTime = 0.2},
+                F = {Enable = true, HoldTime = 0.1}
+            }
+        }
+    }
+}
+loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/e80e11cce2599152482a2d3e7d6b99d7.lua"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "OnyX Hub",
+    Callback = function()
+     loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()
+     end
+  })
+  
+    AddButton(Tab1o, {
+     Name = "Zee Hub",
+    Callback = function()
+    loadstring(game:HttpGet("https://zuwz.me/Ls-Zee-Hub"))()
+    end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "W-Azure",
+    Callback = function()
+    loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/85e904ae1ff30824c1aa007fc7324f8f.lua"))()
+    end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "AnDepZai",
+    Callback = function()
+    repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+loadstring(game:HttpGet("https://raw.githubusercontent.com/trongnguyen345roblox/TRONGNGUYEN/refs/heads/main/andepzainewupdate.txt"))()
+end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "Fly",
+    Callback = function()
+    loadstring(game:HttpGet('https://raw.githubusercontent.com/GhostPlayer352/Test4/main/Vehicle%20Fly%20Gui'))()
+    end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "Dat Thg vng",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/DatThg/refs/heads/main/DatThgV2Vn"))()
+    end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "BlueX Hub",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-BlueX/BlueX-Hub/refs/heads/main/Main.lua"))()
+    end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "TuanAnhIOS",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/AnhTuanDzai-Hub/TuanAnhIOS/refs/heads/main/TuanAnhIOS.lua"))()
+    end
+  })
+  
+  AddButton(Tab2o, {
+     Name = "OMG Hub",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Omgshit/Scripts/main/MainLoader.lua"))()
+    end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "PhanTomFlux",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/sudaisontopxd/PhantomFlux/refs/heads/main/99NightsInTheForest"))()
+    end
+  })
+  
+  AddButton(Tab6o, {
+     Name = "Turbo Fix Lag",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/TurboLite/Script/main/FixLag.lua"))()
+    end
+  })
